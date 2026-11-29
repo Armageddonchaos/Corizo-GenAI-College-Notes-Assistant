@@ -15,7 +15,7 @@ Instead of manually searching through lengthy PDF notes, students can upload the
 
 The system is built using **Retrieval-Augmented Generation (RAG)**, combining semantic search with generative AI to provide document-grounded responses.
 
-🌐 **Live Application:** https://armageddonchaoscorizo-genai-college-notes-assistant-7f8ikxzogv.streamlit.app/
+🌐 **Live Application:** https://armageddonchaoscorizo-genai-college-notes-assistant-7f8ikxzogv.streamlit.app
 
 📂 **GitHub Repository:** https://github.com/Armageddonchaos/Corizo-GenAI-College-Notes-Assistant
 
